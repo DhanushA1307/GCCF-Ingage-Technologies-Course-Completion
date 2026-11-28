@@ -92,4 +92,4 @@ selected_file="${lst[$((choose_file_input))]}"
 
 echo
 #cd "GCCF-Ingage-Technologies-Course-Completion"/${choose_folder_name[$((choose_the_course_no-1))]}
-bash ${selected_file}.sh
+bash "${selected_file}.sh"
