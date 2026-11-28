@@ -27,10 +27,9 @@ case "$choose_the_course_no" in
     1)
         lst=(
             "A Tour of Google Cloud Hands-on Labs"
+            "Getting Started with Cloud Shell and gcloud"
             "Create VM"
             "APP ENGINE"
-            "Deploy an Application to Google Kubernetes Engine"
-            "Getting Started with Cloud Shell and gcloud"
             "Deploy a Cloud Run Function via the Command Line"
             "Deploy an Application to Google Kubernetes Engine"
         )
@@ -39,10 +38,10 @@ case "$choose_the_course_no" in
     2)
         lst=(
             "Manage Cloud Storage with the Google Cloud CLI"
-            "Pub_and_Sub Python"
             "Explore APIs in Google Cloud"
-            "Manage Access Control with IAM"
+            "Pub_and_Sub Python"
             "Authenticate Users with Identity-Aware Proxy"
+            "Manage Access Control with IAM"
         )
         ;;
 
@@ -61,8 +60,8 @@ case "$choose_the_course_no" in
             "Build a Streaming Pipeline Using Dataflow Templates"
             "Build and Run a Dataflow Pipeline Using Python"
             "Cloud Natural Language API"
-            "Annotate Videos Using the Video Intelligence API"
             "Speech-to-Text API"
+            "Annotate Videos Using the Video Intelligence API"
         )
         ;;
 esac
