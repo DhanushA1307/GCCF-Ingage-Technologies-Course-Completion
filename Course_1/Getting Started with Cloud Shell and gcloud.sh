@@ -2,6 +2,7 @@
 
 #!/bin/bash
 # Exit immediately if a command exits with a non-zero status
+echo
 set -e
 echo "=== Step 1: Configuring Environment Variables ==="
 # Retrieve and set the project ID and default zone/region from gcloud config

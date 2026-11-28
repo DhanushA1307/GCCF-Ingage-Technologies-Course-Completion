@@ -9,6 +9,7 @@
 #       the deployment itself are treated as critical.
 #       Fix for 403 serviceusage.services.use: role grant + deploy retry loop.
 # =============================================================================
+echo
 set -uo pipefail
 
 die() { echo "ERROR: $*" >&2; exit 1; }

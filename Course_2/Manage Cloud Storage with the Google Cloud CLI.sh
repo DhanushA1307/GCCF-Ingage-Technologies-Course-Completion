@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-
+echo
 gcloud auth login
 export PROJECT_ID=$(gcloud config get-value project 2>/dev/null || true)
 export ZONE=$(gcloud compute project-info describe \

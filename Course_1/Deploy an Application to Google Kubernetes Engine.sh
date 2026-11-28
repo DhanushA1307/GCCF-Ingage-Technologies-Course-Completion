@@ -1,4 +1,5 @@
 #Deploy an Application to Google Kubernetes Engine
+echo
 gcloud auth login --no-launch-browser
 export PROJECT_ID=$(gcloud config get-value project 2>/dev/null || true)
 export ZONE=$(gcloud compute project-info describe \
