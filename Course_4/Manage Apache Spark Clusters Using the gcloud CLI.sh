@@ -7,6 +7,7 @@
 #read -p "Region: " REGION
 
 #gcloud auth login --no-launch-browser
+echo
 export PROJECT_ID=$(gcloud config get-value project 2>/dev/null || true)
 export ZONE=$(gcloud compute project-info describe \
   --format="value(commonInstanceMetadata.items[google-compute-default-zone])")

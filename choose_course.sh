@@ -39,8 +39,8 @@ case "$choose_the_course_no" in
     2)
         lst=(
             "Manage Cloud Storage with the Google Cloud CLI"
-            "Pub/Sub Python"
-            "Explore APIs in Google Cloud (all-in-one Cloud Shell script)"
+            "Pub_and_Sub Python"
+            "Explore APIs in Google Cloud"
             "Manage Access Control with IAM"
             "Authenticate Users with Identity-Aware Proxy"
         )
@@ -60,7 +60,7 @@ case "$choose_the_course_no" in
             "Manage Apache Spark Clusters Using the gcloud CLI"
             "Build a Streaming Pipeline Using Dataflow Templates"
             "Build and Run a Dataflow Pipeline Using Python"
-            "Cloud Natural Language API: Qwik Start (all-in-one script)"
+            "Cloud Natural Language API"
             "Annotate Videos Using the Video Intelligence API"
             "Speech-to-Text API"
         )
@@ -91,4 +91,5 @@ fi
 selected_file="${lst[$((choose_file_input-1))]}"
 
 echo
-bash "~/GCCF-Ingage-Technologies-Course-Completion/${choose_folder_name[$((choose_the_course_no-1))]}/\"$selected_file\".sh"
+cd "GCCF-Ingage-Technologies-Course-Completion"/${choose_folder_name[$((choose_the_course_no-1))]}
+bash ${selected_file}.sh
