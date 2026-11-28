@@ -88,7 +88,7 @@ if ! [[ "$choose_file_input" =~ ^[0-9]+$ ]] || \
 fi
 
 # Generate Python Command
-selected_file="${lst[$((choose_file_input))]}"
+selected_file="${lst[$((choose_file_input-1))]}"
 
 echo
 #cd "GCCF-Ingage-Technologies-Course-Completion"/${choose_folder_name[$((choose_the_course_no-1))]}
