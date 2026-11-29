@@ -1,5 +1,6 @@
 #!/bin/bash
 echo
+echo "Listing out the Course Folder To Choose and Excute the Corresponding Course or Module on their Lab"
 # Choose Course Folder
 choose_folder_name=("Course_1" "Course_2" "Course_3" "Course_4")
 
