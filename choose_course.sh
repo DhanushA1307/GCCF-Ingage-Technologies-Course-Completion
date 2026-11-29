@@ -89,4 +89,5 @@ fi
 # Generate Python Command
 selected_file="${lst[$((choose_file_input-1))]}"
 
+echo
 bash "${selected_file}.sh"
