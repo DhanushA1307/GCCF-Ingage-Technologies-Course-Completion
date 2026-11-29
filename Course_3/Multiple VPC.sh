@@ -18,8 +18,8 @@ export REGION_US=${ZONE_US%-*}
 gcloud config set project $PROJECT_ID
 gcloud config set compute/region $REGION_US
 gcloud config set compute/zone $ZONE_US
-
-read -p "Enter Region 2: " REGION_EU
+echo 
+read -p "Enter Region 2 [search on the 'privatesubnet-2']: " REGION_EU
 export REGION_EU
 
 #PROJECT_ID=$(gcloud config get-value project)
