@@ -1,7 +1,9 @@
 #!/bin/bash
 echo
+echo "Listing out the Course Folder To Choose and Excute the Corresponding Course or Module on their Lab"
+echo
 # Choose Course Folder
-choose_folder_name=("Course_1" "Course_2" "Course_3" "Course_4")
+choose_folder_name=("Course_1_Cloud_Computing_Fundamentals" "Course_2_Infrastructure_in_Google_Cloud" "Course_3_Networking_Security_in_Google_Cloud" "Course_4_Data_ML_and_AI_in_Google_Cloud")
 
 for course in "${choose_folder_name[@]}"; do
     echo "$course"
@@ -89,4 +91,5 @@ fi
 # Generate Python Command
 selected_file="${lst[$((choose_file_input-1))]}"
 
+echo
 bash "${selected_file}.sh"
