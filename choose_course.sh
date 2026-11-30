@@ -1,8 +1,9 @@
 #!/bin/bash
 echo
 echo "Listing out the Course Folder To Choose and Excute the Corresponding Course or Module on their Lab"
+echo
 # Choose Course Folder
-choose_folder_name=("Course_1" "Course_2" "Course_3" "Course_4")
+choose_folder_name=("Course_1: Cloud Computing Fundamentals" "Course_2: Infrastructure in Google Cloud" "Course_3: Networking & Security in Google Cloud" "Course_4: Data, ML, and AI in Google Cloud")
 
 for course in "${choose_folder_name[@]}"; do
     echo "$course"
